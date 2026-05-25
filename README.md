@@ -1,13 +1,12 @@
 <div align="center">
 
-# <span style="color:#f39c12;">PANIGRAHI NAVYA SRI</span>
+# PANIGRAHI NAVYA SRI
 
 ### Code • Learn • Build • Repeat
 
-<div align="center">
 <img src="https://i.pinimg.com/1200x/9d/e1/a0/9de1a04d2e76d3f8fa6c7f4062cdbcec.jpg" width="700"/>
-</div>
 
+</div>
 
 ---
 
@@ -53,7 +52,7 @@
 
 ### 🤖 Artificial Intelligence
 <p align="left">
-   <img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
   <img src="https://img.shields.io/badge/Prompt%20Engineering-000000?style=for-the-badge&logo=openai&logoColor=white"/>
 </p>
 
@@ -66,23 +65,22 @@
 
 ## 🌐 Connect With Me
 
-<p align="center">
+<p align="left">
   <a href="https://www.linkedin.com/in/navya-sri-panigrahi/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://www.hackerrank.com/profile/_Navya31_" target="_blank">
     <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
   </a>
-  <a hrefhttps://leetcode.com/u/_navi315_/" target="_blank">
+  <a href="https://leetcode.com/u/_navi315_/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
   <a href="https://codeforces.com/profile/_navii_" target="_blank">
-  <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
   </a>
 </p>
 
 ---
-
 
 <div align="center">
 
